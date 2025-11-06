@@ -1,0 +1,12 @@
+body { margin:0; font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif; }
+#topbar { background:#0b5cff; color:white; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; }
+#topbar h1 { margin:0; font-size:18px; }
+#controls { display:flex; gap:8px; align-items:center; }
+#map { height:60vh; width:100%; }
+#listPanel { padding:12px; }
+#shelterList { max-height:30vh; overflow:auto; border:1px solid #ddd; padding:8px; background:#fafafa; }
+.shelter-item { padding:8px; border-bottom:1px solid #eee; }
+.shelter-item:last-child { border-bottom:none; }
+.legend { margin-top:8px; font-size:13px; color:#444; }
+button { cursor:pointer; }
+#filters { display:flex; gap:8px; align-items:center; margin-bottom:8px; flex-wrap:wrap; }

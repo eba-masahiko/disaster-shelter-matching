@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>避難所需給マッチング（試作）</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+ integrity="sha256-sA+q0Zb3rZBqgqv+v2kX5QZ4Wm4b0z8m+g1LZ5x0XkM=" crossorigin=""/>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="topbar">
+  <h1>避難所需給マッチング（試作）</h1>
+  <div id="controls">
+    <label for="regionSelect">初期表示:</label>
+    <select id="regionSelect"></select>
+    <button id="goBtn">表示</button>
+    <button id="centerAllBtn">全国を表示</button>
+  </div>
+</div>
+
+<div id="map"></div>
+
+<div id="listPanel">
+  <h2>避難所一覧（フィルタ）</h2>
+  <div id="filters">
+    <label>ステータス:
+      <select id="statusFilter">
+        <option value="">全て</option>
+        <option value="不足">不足</option>
+        <option value="手配中">手配中</option>
+        <option value="完了">完了</option>
+      </select>
+    </label>
+    <label>物資:
+      <select id="itemFilter">
+        <option value="">全て</option>
+        <option value="食糧">食糧</option>
+        <option value="水">水</option>
+        <option value="衣料">衣料</option>
+        <option value="医療用品">医療用品</option>
+        <option value="オムツ">オムツ</option>
+        <option value="発電機">発電機</option>
+      </select>
+    </label>
+    <button id="applyFilter">適用</button>
+    <button id="resetFilter">リセット</button>
+  </div>
+  <div id="shelterList"></div>
+  <p class="legend"><strong>凡例</strong>：赤＝不足、黄＝手配中、緑＝完了</p>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+ integrity="sha256-o9N1j7k3T9k3b0g4gQ6kQm6sR3s6G1n5qz3p2Z0vQ/I=" crossorigin=""></script>
+<script src="script.js"></script>
+</body>
+</html>
